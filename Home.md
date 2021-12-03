@@ -1,3 +1,3 @@
-Welcome to the 067 wiki!
+# Welcome to the 067 wiki!
 
-Locate the pages on the right and click on them!
+## Locate The Pages On The Right And Click On Them!
