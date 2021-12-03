@@ -1,12 +1,20 @@
-## Steps
 1. Obtain rasberry pi
 2. Setup github in console
 3. Setup enviornment in console, install pip and other things
 4. Build service file
 5. Set up nginx
+6. instal gunicorn
+7. test python in browser
+8. test gunicorn in browser
+9. build gunicorn and nginx configuration files
+10. enable service permanently
+11. register a IP address to a domain
+12. port forward from internal host to internet
 
 **We will redeploy our website each week on Friday to ensure the most recent version of the site is uploaded.
-
-Backup deployer: Stanley Yan
+backup deployer: stanley
+1. make changes to website
+2. commit and push
+3. choose deployment plan path from console
 
 Verified by: Leo Sun, Brian Zhang, Zach Ye, Stanley Yan
