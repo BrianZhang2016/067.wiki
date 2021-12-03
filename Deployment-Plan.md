@@ -1,3 +1,4 @@
+## Steps
 1. Obtain rasberry pi
 2. Setup github in console
 3. Setup enviornment in console, install pip and other things
