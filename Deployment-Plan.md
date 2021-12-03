@@ -6,6 +6,7 @@
 5. Set up nginx
 
 **We will redeploy our website each week on Friday to ensure the most recent version of the site is uploaded.
-backup deployer: stanley
+
+Backup deployer: Stanley Yan
 
 Verified by: Leo Sun, Brian Zhang, Zach Ye, Stanley Yan
