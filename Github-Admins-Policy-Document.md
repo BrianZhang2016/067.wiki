@@ -1,1 +1,3 @@
 The .gitignore file is used to ignore certain files, like .idea. To avoid problems with commits, we plan to commit the code after finishing the code we were working on. Then pull from the main branch in case someone changed something. Lastly, push the code you've been working on after you check and see if the pull has affected your code. Yes, our group has considered branching techniques and pull requests as it can create separate working spaces for our project/website. I plan to seek information about managing merge or commit problems and share them with my group through verbal/github wiki and contributing guidelines for new contributors.
+
+Verified by: Leo Sun, Brian Zhang, Zach Ye, Stanley Yan
