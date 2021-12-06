@@ -11,6 +11,8 @@
 11. register a IP address to a domain
 12. port forward from internal host to internet
 
+Each week on Thursday, we will push 8pm to make sure everything is ready for Friday.
+
 **We will redeploy our website each week on Friday to ensure the most recent version of the site is uploaded.
 backup deployer: stanley
 1. make changes to website
