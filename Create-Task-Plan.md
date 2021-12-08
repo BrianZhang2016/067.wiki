@@ -21,12 +21,8 @@ Show how it running on website then show code
 Written Response responses to prompts (No collaboration) 
 
 
-## Brian& Zach: 
-
-Using Scratch 
+## Create Task Plan
+Using Scratch
 * Creating a game 
-
-## Leo& Stanley
-
 * create a skill/speed based game incorporating principles with RGB and binary
 * could be typing speed test, reaction speed, etc.
