@@ -29,3 +29,4 @@ Using Scratch
 ## Leo& Stanley
 
 * create a skill/speed based game incorporating principles with RGB and binary
+** could be typing speed test, reaction speed, etc.
