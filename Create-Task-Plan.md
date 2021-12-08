@@ -27,3 +27,5 @@ Using Scratch
 * Creating a game 
 
 ## Leo& Stanley
+
+* create a skill/speed based game incorporating principles with RGB and binary
