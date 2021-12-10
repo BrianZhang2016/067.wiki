@@ -7,8 +7,8 @@
 
 [Deployment Plan](https://github.com/BrianZhang2016/067/wiki/Deployment-Plan)
 
-[Github Admins Policy Document] (https://github.com/BrianZhang2016/067/wiki/Github-Admins-Policy-Document)
+[Github Admins Policy Document](https://github.com/BrianZhang2016/067/wiki/Github-Admins-Policy-Document)
 
-[Scrum Board Plan] (https://github.com/BrianZhang2016/067/wiki/Scrum-Board-Plan)
+[Scrum Board Plan](https://github.com/BrianZhang2016/067/wiki/Scrum-Board-Plan)
 
-[Wiki Theme] (https://github.com/BrianZhang2016/067/wiki/Wiki-Theme)
+[Wiki Theme](https://github.com/BrianZhang2016/067/wiki/Wiki-Theme)
