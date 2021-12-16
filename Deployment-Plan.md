@@ -1,4 +1,4 @@
-1. Obtain rasberry pi
+1. Obtain aws account
 2. Setup github in console
 3. Setup enviornment in console, install pip and other things
 4. Build service file
@@ -22,3 +22,6 @@ backup deployer: stanley
 Verified by: Leo Sun, Brian Zhang, Zach Ye, Stanley Yan
 
 Backup: Brian Zhang, Zach Ye, Stanley Yan, 
+
+Update procedure:
+log in ssh, choose 067 directory, git pull, sudo systemctl restart homesite.service
