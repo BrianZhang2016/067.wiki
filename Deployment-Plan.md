@@ -13,7 +13,7 @@
 
 Each week on Thursday, we will push 8pm to make sure it is deployed at 9pm, make sure everything is ready for Friday.
 
-**We will redeploy our website each week on Friday to ensure the most recent version of the site is uploaded.
+## We will redeploy our website each week on Friday to ensure the most recent version of the site is uploaded.
 backup deployer: stanley
 1. make changes to website
 2. commit and push
@@ -26,7 +26,7 @@ Backup: Brian Zhang, Zach Ye, Stanley Yan,
 **Update procedure:
 log in ssh, choose 067 directory, git pull, install requirements.txt, sudo systemctl restart homesite.service
 
-**nginx config:
+## nginx config:
 
 ```
 server {
@@ -65,7 +65,7 @@ server {
 }
 ```
 
-**service config:
+## service config:
 ```
 [Unit]
 Description=Gunicorn instance to serve homesite web project
