@@ -23,10 +23,10 @@ Verified by: Leo Sun, Brian Zhang, Zach Ye, Stanley Yan
 
 Backup: Brian Zhang, Zach Ye, Stanley Yan, 
 
-Update procedure:
+**Update procedure:
 log in ssh, choose 067 directory, git pull, sudo systemctl restart homesite.service
 
-nginx config:
+**nginx config:
 
 ```
 server {
@@ -63,4 +63,22 @@ server {
 
 
 }
+```
+
+**service config:
+```
+[Unit]
+Description=Gunicorn instance to serve homesite web project
+After=network.target
+
+[Service]
+User=leosun
+Group=www-data
+WorkingDirectory=/home/leosun/067
+Environment="PATH=/home/leosun/067/homesite/bin"
+ExecStart=/home/leosun/067/homesite/bin/gunicorn --workers 3 --bind localhost:80
+00 -m 007 main:app
+
+[Install]
+WantedBy=multi-user.target
 ```
