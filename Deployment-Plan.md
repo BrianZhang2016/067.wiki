@@ -25,3 +25,39 @@ Backup: Brian Zhang, Zach Ye, Stanley Yan,
 
 Update procedure:
 log in ssh, choose 067 directory, git pull, sudo systemctl restart homesite.service
+
+nginx config:
+server {
+    server_name team067.tk;
+
+    location /static {
+	alias /home/leosun/067/static;
+    }
+
+    location / {
+        include /etc/nginx/proxy_params;
+        proxy_pass http://localhost:8000;
+	proxy_redirect off;
+    }
+
+    listen 443 ssl; # managed by Certbot
+    ssl_certificate /etc/letsencrypt/live/team067.tk/fullchain.pem; # managed by
+ Certbot
+    ssl_certificate_key /etc/letsencrypt/live/team067.tk/privkey.pem; # managed 
+by Certbot
+    include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by Certbot
+
+}
+server {
+    if ($host = team067.tk) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+
+    listen 80;
+    server_name team067.tk;
+    return 404; # managed by Certbot
+
+
+}
