@@ -27,6 +27,8 @@ Update procedure:
 log in ssh, choose 067 directory, git pull, sudo systemctl restart homesite.service
 
 nginx config:
+
+```
 server {
     server_name team067.tk;
 
@@ -61,3 +63,4 @@ server {
 
 
 }
+```
