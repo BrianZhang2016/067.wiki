@@ -24,7 +24,7 @@ Verified by: Leo Sun, Brian Zhang, Zach Ye, Stanley Yan
 Backup: Brian Zhang, Zach Ye, Stanley Yan, 
 
 **Update procedure:
-log in ssh, choose 067 directory, git pull, sudo systemctl restart homesite.service
+log in ssh, choose 067 directory, git pull, install requirements.txt, sudo systemctl restart homesite.service
 
 **nginx config:
 
