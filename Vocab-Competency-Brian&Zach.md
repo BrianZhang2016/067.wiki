@@ -1,6 +1,6 @@
 * Binary/Hexadecimal, Bit, Nibble, Byte
 
-Binary:
+Binary: System of numbers usually consists of 1's and 0's
 
 Hexadecimal:
 
