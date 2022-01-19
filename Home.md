@@ -13,6 +13,6 @@
 
 [Vocab Competency Brian&Zach](https://github.com/BrianZhang2016/067/wiki/Vocab-Competency-Brian&Zach)
 
-[Vocab Competency Leo&Stanley](https://github.com/BrianZhang2016/067/wiki/Vocab-Competency-Brian&Zach)
+[Vocab Competency Leo&Stanley](https://github.com/BrianZhang2016/067/wiki/Vocab-Competency-Leo&Stanley)
 
 [Wiki Theme](https://github.com/BrianZhang2016/067/wiki/Wiki-Theme)
