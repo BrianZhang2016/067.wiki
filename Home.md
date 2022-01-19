@@ -11,6 +11,8 @@
 
 [Scrum Board Plan](https://github.com/BrianZhang2016/067/wiki/Scrum-Board-Plan)
 
-[Vocab Competency](https://github.com/BrianZhang2016/067/wiki/Vocab-Competency)
+[Vocab Competency Brian&Zach](https://github.com/BrianZhang2016/067/wiki/Vocab-Competency-Brian&Zach)
+
+[Vocab Competency Leo&Stanley](https://github.com/BrianZhang2016/067/wiki/Vocab-Competency-Brian&Zach)
 
 [Wiki Theme](https://github.com/BrianZhang2016/067/wiki/Wiki-Theme)
