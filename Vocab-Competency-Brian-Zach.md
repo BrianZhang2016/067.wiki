@@ -1,4 +1,9 @@
 * Binary/Hexadecimal, Bit, Nibble, Byte
+Binary:
+Hexadecimal:
+Bit: Basic unit for computing. Usually displayed as 1 or 0. 1 being on and 0 being off.
+Nibble: A group of 4 bits
+Byte: A group of 8 bits
 * Data, Data Abstraction
 * Lossless/Lossy Compression
 * Metadata
