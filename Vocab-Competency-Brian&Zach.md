@@ -48,9 +48,48 @@ Dependencies: A piece of code that is important in another part of the code
 
 Import: Grating access for a code to access another code
 * Web API, REST, FETCH, Async, Request, Response
-* Blueprints
-* MVC
+
+Web API: An Application Programming Interface is a interface that provides communication between software applications. On our website, it is used to access data from a database. 
+
+REST: Representational State Transfer is a system/style that provides standards in order for computer systems to communicate. 
+
+FETCH: FETCH is the asynchronous accessing as well as manipulation across a network. 
+
+Async: An asynchronous operation can move to new tasks before old ones are completed. 
+
+Request: A request is when a computer requests data (communication in network).
+
+Response: A response is when a computer responds to a request for data. 
+
+* Blueprints : A blueprint is a plan/roadmap for what you want your software to look like. 
+
+* MVC: A model/view/control is a design pattern that is used to represent the relationship in between user interfaces and databases. 
+
 * Code Sequence, Procedures/Functions, Procedural Abstraction
+
+Code Sequence: A code sequence is a basic algorithm, where instructions/steps and executed in order. 
+
+Procedures/Functions: A procedure is a module of code that executes a task that is referenced in a larger body of source code. 
+
+Procedural Abstraction: Abstraction is the process of simplifying code. You may do this by ignoring little details. Procedural abstraction is when you generalize using variables. 
+
 * OOP, Class, Attribute, Method, Object
-* CRUD
-* Sort, Search-Linear/Binary
+
+OOP: Object Oriented Programming are models that focus on objects. 
+
+Class: A class is a blueprint for object, which provides initial values. 
+
+Attribute: An attribute is data stored within a class. Attributes are used to represent qualities/states of the class. 
+
+Method: A method is a procedure that is part of a class, which is in an object within that class. They are used and reused at any point. 
+
+Object: An object is a abstract data type. It can have different attributes. 
+
+
+* CRUD: Create/read/update/delete are the functions of a data base. 
+
+* Sort: Sort is the reorganization of items within a defined order. 
+
+* Search-Linear: A linear search is the finding of a element within a list. 
+
+* Binary: A two symbol number system
