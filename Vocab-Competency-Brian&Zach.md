@@ -1,5 +1,7 @@
 * Binary/Hexadecimal, Bit, Nibble, Byte
 
+![](https://sites.google.com/site/sjsuee30s17/_/rsrc/1480385457489/franksnotes/70-binary-bit-logic/decimal_binary_hex.gif?height=320&width=236)`
+
 Binary: System of numbers usually consists of 1's and 0's
 
 Hexadecimal: Base 16 system which is used to display characters and numbers
