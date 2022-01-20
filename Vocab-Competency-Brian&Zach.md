@@ -53,6 +53,8 @@ Import: Grating access for a code to access another code
 
 Web API: An Application Programming Interface is a interface that provides communication between software applications. On our website, it is used to access data from a database. 
 
+![](https://user-images.githubusercontent.com/37047405/150419295-b6045482-06b7-4283-b7be-2a62772b8480.png)
+
 REST: Representational State Transfer is a system/style that provides standards in order for computer systems to communicate. 
 
 FETCH: FETCH is the asynchronous accessing as well as manipulation across a network. 
