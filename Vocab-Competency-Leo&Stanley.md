@@ -1,7 +1,7 @@
 **Binary/Hexadecimal, Bit, Nibble, Byte**
 1. Binary: numbers represented on base 2 instead of base 10
 
-![](https://www.lifewire.com/thmb/K2MXyxT29jXFT5W0GKpTy1uu3lc=/1280x720/smart/filters:no_upscale()/what-is-binary-and-how-does-it-work-4692749-1-1eaec2e636424e71bb35419ef8d5005b.png)
+![](https://i0.wp.com/blog.doublehelix.csiro.au/wp-content/uploads/2014/01/binary1.jpg?ssl=1)
 
 2. Hexadecimal: numbers represented on base 16 instead of base 10 (use of letters A-F for decimal numbers 10-15)
 3. Bit: each 1/0 in a binary number
@@ -16,8 +16,12 @@
 1. Lossless: quality remains the same. Used when sending code, or documents with text
 2. Lossy: permanently removes some details. Used when sending videos, audios, or photos.
 
+![](https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png)
+
 **Metadata**
 1. Metadata is data about data. Examples include author, date of creation, size, etc.
+
+![](https://lh3.googleusercontent.com/5wlaAfmF9P-5t6-tLsBBoH1pVRvebbnr1BEwaerT-c5qQifTCpRkfwnJ47joWGv-jVqhACRjgJKeWPtQWAr0HIR2brIKGUfLUepC6x-NcuzxpJ7pIP7SAeToph6_rTFIvnSAp-kTRg=w2400)
 
 **Computer Network, Parallel/Distributed computing**
 1. Computer Network: 
