@@ -129,6 +129,6 @@ Object: An object is a abstract data type. It can have different attributes.
 
 ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png)
 
-* Binary: A two symbol number system
+* Search Binary: An algorithm to find item (list). 
 
-![](https://www.lifewire.com/thmb/K2MXyxT29jXFT5W0GKpTy1uu3lc=/1280x720/smart/filters:no_upscale()/what-is-binary-and-how-does-it-work-4692749-1-1eaec2e636424e71bb35419ef8d5005b.png)
+![](https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png)
