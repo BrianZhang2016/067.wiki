@@ -97,7 +97,7 @@ Procedural Abstraction: Abstraction is the process of simplifying code. You may 
 
 * OOP, Class, Attribute, Method, Object
 
-OOP: Object Oriented Programming are models that focus on objects. 
+OOP: Object Oriented Programming are models that focus on objects (not functions). 
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--yR9z_YIG--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/q926dojhwqyfbbban1qp.png)
 
