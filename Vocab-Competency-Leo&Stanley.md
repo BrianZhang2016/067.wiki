@@ -1,4 +1,4 @@
-* Binary/Hexadecimal, Bit, Nibble, Byte
+** Binary/Hexadecimal, Bit, Nibble, Byte**
 1. Binary: numbers represented on base 2 instead of base 10
 2. Hexadecimal: numbers represented on base 16 instead of base 10 (use of letters A-F for decimal numbers 10-15)
 3. Bit: each 1/0 in a binary number
@@ -14,7 +14,7 @@
 1. Metadata is data about data. Examples include author, date of creation, size, etc.
 * Computer Network, Parallel/Distributed computing
 1. Computer Network: 
-* Protocol, TCP/IP, HTTP, GET, POST*
+* Protocol, TCP/IP, HTTP, GET, POST
 1. Protocol: rules determining how data can be transmitted through devices. Allows devices to communcate regardless of design/processes/design.
 2. TCP/IP: transmission control protocol / internet protocol: "language of the internet" or communication protocols used in internet
 3. HTTP: HyperText Transfer Protocol: communication protocol that connects webservers to internet/intranet. 2 most common http methods: GET/POST
