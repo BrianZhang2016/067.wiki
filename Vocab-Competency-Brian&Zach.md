@@ -119,7 +119,7 @@ Object: An object is a abstract data type. It can have different attributes.
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--yR9z_YIG--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/q926dojhwqyfbbban1qp.png)
 
-* CRUD: Create/read/update/delete are the functions of a data base. 
+* CRUD: (Storage App) Create/read/update/delete are the functions of a data base. 
 
 ![](https://s33046.pcdn.co/wp-content/uploads/2018/12/word-image-228.png)
 
