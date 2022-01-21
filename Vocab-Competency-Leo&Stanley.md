@@ -26,18 +26,40 @@
 4. GET: request data from specified source
 5. POST: send data to source to create/update
 
-**Dependencies, Import**
+**Library, Dependencies, Import**
+1. Library: a collection of things that could be used for programs
+2. Dependencies: when a program relies on another program for it to run (it *depends* on another program)
+3. Import: bringing files in from a different program that can be used in the user's program
 
 **Web API, REST, FETCH, Async, Request, Response**
+1. Web Api: application programming interface, allows communication between applications and can be used to pull data from libraries
+2. REST: representational state transfer, a system for making standards between computers - easier communication
+3. FETCH: getting data from somewhere that is to be used in the program
+4. Async: allows for the program to move on to new tasks before old ones are finished
+5. Request: a computer sends a request to another computer
+6. Response: responding to a request sent by another computer
 
 **Blueprints**
+1. Blueprints are used to organize a flask application. It allows for more simplicity and organization.
 
 **MVC**
+1. model view controller, used for separating what is being displayed and the data - you can change one without changing the other. Model is for data logic, the view is for transferring the data from the model tot he user, the controller is used to change the view when the data changes.
 
 **Code Sequence, Procedures/Functions, Procedural Abstraction**
+1. Code Sequence: an algorithm in which multiple commands are executed in a certain order
+2. Procedures/Functions: procedures are instructions for the computer to execute the program. Functions are similar but they return outputs from different inputs.
+3. Procedural Abstraction: simplifying what is shown rather than what is really going on behind the scenes - using a program without understanding the entirety of the code
 
 **OOP, Class, Attribute, Method, Object**
+1. OOP: object-oriented programming - revolves around objects instead of functions
+2. Class: used to make one or more objects in OOP, an object can have specific variables that don't apply to the whole program.
+3. Attribute: when code can be set to different values - results in a changed look of function
+4. Method: can be called by an objects
+5. Object: data that represents something and is referenced - contains certain values
 
 **CRUD**
+1. CRUD: create, read, update, delete - functions of a database
 
 **Sort, Search-Linear/Binary**
+1. Sort: an operation that puts data in order
+2. Search-Linear/Binary: a linear search goes down the list 1 by 1 until finding the specified item or reaching the end of the list. A binary search keeps cutting the data in half until reaching the specified item. Binary searches only work with sorted data.
