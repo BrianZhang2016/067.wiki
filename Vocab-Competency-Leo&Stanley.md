@@ -1,6 +1,8 @@
 **Binary/Hexadecimal, Bit, Nibble, Byte**
 1. Binary: numbers represented on base 2 instead of base 10
+
 ![](https://www.lifewire.com/thmb/K2MXyxT29jXFT5W0GKpTy1uu3lc=/1280x720/smart/filters:no_upscale()/what-is-binary-and-how-does-it-work-4692749-1-1eaec2e636424e71bb35419ef8d5005b.png)
+
 2. Hexadecimal: numbers represented on base 16 instead of base 10 (use of letters A-F for decimal numbers 10-15)
 3. Bit: each 1/0 in a binary number
 4. Nibble: group of 4 bits 
@@ -64,4 +66,5 @@
 **Sort, Search-Linear/Binary**
 1. Sort: an operation that puts data in order
 2. Search-Linear/Binary: a linear search goes down the list 1 by 1 until finding the specified item or reaching the end of the list. A binary search keeps cutting the data in half until reaching the specified item. Binary searches only work with sorted data.
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Fractional_cascading.svg/550px-Fractional_cascading.svg.png)
