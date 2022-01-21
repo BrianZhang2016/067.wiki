@@ -36,6 +36,9 @@
 
 **Web API, REST, FETCH, Async, Request, Response**
 1. Web Api: application programming interface, allows communication between applications and can be used to pull data from libraries
+
+![](https://user-images.githubusercontent.com/89223570/150596153-f53349c3-768c-460f-a264-5e6ee8c690d6.png)
+
 2. REST: representational state transfer, a system for making standards between computers - easier communication
 3. FETCH: getting data from somewhere that is to be used in the program
 4. Async: allows for the program to move on to new tasks before old ones are finished
