@@ -13,6 +13,8 @@ Nibble: A group of 4 bits
 Byte: A group of 8 bits
 * Data, Data Abstraction
 
+Data: Information that's stored and processed 
+
 Data abstraction: Reduces the body of data to have a simpler display or the entire code
 * Lossless/Lossy Compression
 
@@ -33,22 +35,22 @@ Distributed computing: Many different computers working together on a task
 
 Protocol: A list of steps and constraints to follow when something happens
 
-TCP: The process where data is sent to an IP
+TCP (Transmission Control Protocol): The process where data is sent to an IP
 
-IP: Unique address that can receive data
+IP (Internet Protocol): Unique address that can receive data
 
-HTTP: Allows communication data to transfer between users and servers
+HTTP (HyperText Transfer Protocol): Allows communication data to transfer between users and servers. Uses GET&POST
 
 GET: Provides data, even in URLs
 
 POST: Sends data directly to the server instead of the URL
 * Library, Dependencies, Import
 
-Library: Collection of resources used in programs
+Library: Collection of resources (data) used in programs
 
-Dependencies: A piece of code that is important in another part of the code
+Dependencies: A piece of code that is important in another part of the code. Other codes _depends_ on it 
 
-Import: Grating access for a code to access another code
+Import: Grating access for a code to access another code. Using another code to improve your code
 * Web API, REST, FETCH, Async, Request, Response
 
 Web API: An Application Programming Interface is a interface that provides communication between software applications. On our website, it is used to access data from a database. 
@@ -97,7 +99,7 @@ Procedural Abstraction: Abstraction is the process of simplifying code. You may 
 
 * OOP, Class, Attribute, Method, Object
 
-OOP: Object Oriented Programming are models that focus on objects (not functions). 
+OOP: Object Oriented Programming are models that focus on objects. 
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--yR9z_YIG--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/q926dojhwqyfbbban1qp.png)
 
@@ -132,5 +134,3 @@ Object: An object is a abstract data type. It can have different attributes.
 * Search Binary: An algorithm to find item (list). 
 
 ![](https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png)
-
-in order vs random
