@@ -79,7 +79,7 @@ Response: A response is when a computer responds to a request for data.
 
 ![](https://uploads.gravitatedesign.com/legacy/blueprint_for_coding.jpg)
 
-* MVC: A model/view/control is a design pattern that is used to represent the relationship in between user interfaces and databases. 
+* MVC: A model/view/control is a design pattern that is used to represent the relationship in between user interfaces and databases. Model is for data logic, the view is for transferring the data from the model tot he user, the controller is used to change the view when the data changes. 
 
 ![](https://www.tutorialspoint.com/mvc_framework/images/model_view_controller.jpg)
 
