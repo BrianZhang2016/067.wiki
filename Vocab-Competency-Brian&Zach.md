@@ -132,3 +132,5 @@ Object: An object is a abstract data type. It can have different attributes.
 * Search Binary: An algorithm to find item (list). 
 
 ![](https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png)
+
+in order vs random
