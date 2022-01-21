@@ -15,7 +15,7 @@ Byte: A group of 8 bits
 
 Data: Information that's stored and processed 
 
-Data abstraction: Reduces the body of data to have a simpler display or the entire code
+Data abstraction: Reduces the body of data to have a simpler display or the entire code. Ex: RGB Binary
 * Lossless/Lossy Compression
 
 Lossless: Doesn't Lose data when compressed. Can replicate original code perfectly
@@ -28,7 +28,7 @@ Metadata: Data that displays data from other data
 
 Computer Network: A computer having the ability to connect with other computers to exchange data
 
-Parallel computing: One single computer working on many different tasks
+Parallel Computing: One single computer working on many different tasks
 
 Distributed computing: Many different computers working together on a task
 * Protocol, TCP/IP, HTTP, GET, POST
