@@ -1,5 +1,6 @@
 **Binary/Hexadecimal, Bit, Nibble, Byte**
 1. Binary: numbers represented on base 2 instead of base 10
+![](https://www.lifewire.com/thmb/K2MXyxT29jXFT5W0GKpTy1uu3lc=/1280x720/smart/filters:no_upscale()/what-is-binary-and-how-does-it-work-4692749-1-1eaec2e636424e71bb35419ef8d5005b.png)
 2. Hexadecimal: numbers represented on base 16 instead of base 10 (use of letters A-F for decimal numbers 10-15)
 3. Bit: each 1/0 in a binary number
 4. Nibble: group of 4 bits 
