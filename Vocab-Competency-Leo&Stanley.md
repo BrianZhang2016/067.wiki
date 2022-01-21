@@ -1,4 +1,4 @@
-** Binary/Hexadecimal, Bit, Nibble, Byte**
+**Binary/Hexadecimal, Bit, Nibble, Byte**
 1. Binary: numbers represented on base 2 instead of base 10
 2. Hexadecimal: numbers represented on base 16 instead of base 10 (use of letters A-F for decimal numbers 10-15)
 3. Bit: each 1/0 in a binary number
