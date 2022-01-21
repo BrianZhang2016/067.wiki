@@ -4,6 +4,7 @@
 3. Bit: each 1/0 in a binary number
 4. Nibble: group of 4 bits 
 5. Byte: group of 8 bits
+
 **Data, Data Abstraction**
 1. Data: info processed/stored by computer that can be processed by human or machines
 2. Data Abstraction: remove unimportant details to focus on esesntial features. 
