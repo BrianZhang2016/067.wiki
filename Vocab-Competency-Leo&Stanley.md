@@ -64,3 +64,4 @@
 **Sort, Search-Linear/Binary**
 1. Sort: an operation that puts data in order
 2. Search-Linear/Binary: a linear search goes down the list 1 by 1 until finding the specified item or reaching the end of the list. A binary search keeps cutting the data in half until reaching the specified item. Binary searches only work with sorted data.
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Fractional_cascading.svg/550px-Fractional_cascading.svg.png)
