@@ -14,7 +14,7 @@
 1. Metadata is data about data. Examples include author, date of creation, size, etc.
 * Computer Network, Parallel/Distributed computing
 1. Computer Network: 
-** Protocol, TCP/IP, HTTP, GET, POST
+* Protocol, TCP/IP, HTTP, GET, POST*
 1. Protocol: rules determining how data can be transmitted through devices. Allows devices to communcate regardless of design/processes/design.
 2. TCP/IP: transmission control protocol / internet protocol: "language of the internet" or communication protocols used in internet
 3. HTTP: HyperText Transfer Protocol: communication protocol that connects webservers to internet/intranet. 2 most common http methods: GET/POST
