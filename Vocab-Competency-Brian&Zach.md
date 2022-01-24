@@ -26,6 +26,8 @@ Lossy: Losses some data when compressed. Can not replicate original code perfect
 Metadata: Data that displays data from other data
 * Computer Network, Parallel/Distributed computing
 
+![](https://www.researchgate.net/profile/Muhammad-Ashraf-52/publication/331373674/figure/fig1/AS:730820847345669@1551252676887/Distributed-vs-Parallel-Computing-2-Related-Work-The-first-widely-used-distributed.png)
+
 Computer Network: A computer having the ability to connect with other computers to exchange data
 
 Parallel Computing: One single computer working on many different tasks
@@ -45,6 +47,18 @@ GET: Provides data, even in URLs
 
 POST: Sends data directly to the server instead of the URL
 * Library, Dependencies, Import
+
+```
+# import "packages" from flask
+from flask import request
+from flask import render_template
+import json
+import requests
+from __init__ import app
+from crud2.crud_app import app_crud1
+from crud2.crud_app import app_crud1
+from crud2.app_crud_api import app_crud_api
+```
 
 Library: Collection of resources (data) used in programs
 
