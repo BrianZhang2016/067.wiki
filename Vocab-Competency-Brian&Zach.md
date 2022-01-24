@@ -75,7 +75,7 @@ Response: A response is when a computer responds to a request for data.
 
 ![](https://miro.medium.com/max/573/1*bx2bWzqeKCBndthiLGMK5g.png)
 
-* Blueprints : A blueprint is used as an organization for flask applications (simple).
+* Blueprints : A blueprint is used as an organization for flask applications (simple). Used to simplify large applications that contain templates, static templates, and py files. 
 
 ![](https://uploads.gravitatedesign.com/legacy/blueprint_for_coding.jpg)
 
