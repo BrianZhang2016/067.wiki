@@ -13,6 +13,19 @@ Nibble: A group of 4 bits
 Byte: A group of 8 bits
 * Data, Data Abstraction
 
+```
+ {% for row in image.data[:256+1] %}
+              <tr>
+                <td>{{loop.index}}</td>
+                <td>{{row}}</td>
+                <td>{{image.hex_array[loop.index - 1]}}</td>
+                <td>{{image.binary_array[loop.index - 1]}}
+              </tr>
+              {% if loop.index > 256 %}
+              <tr><td>...</td><td>truncated</td><td>...</td><td>...</td></tr>
+              {% endif %}
+```
+
 Data: Information that's stored and processed 
 
 Data abstraction: Reduces the body of data to have a simpler display or the entire code. Ex: RGB Binary
