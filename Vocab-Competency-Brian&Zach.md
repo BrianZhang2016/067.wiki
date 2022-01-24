@@ -50,13 +50,13 @@ Distributed computing: Many different computers working together on a task
 
 Protocol: A list of steps and constraints to follow when something happens
 
-TCP (Transmission Control Protocol): The process where data is sent to an IP
+TCP (Transmission Control Protocol): The process where data is sent to an IP. Transfer data across the internet.
 
 IP (Internet Protocol): Unique address that can receive data
 
 HTTP (HyperText Transfer Protocol): Allows communication data to transfer between users and servers. Uses GET&POST
 
-GET: Provides data, even in URLs
+GET: Provides data, even in URLs. Gets data from somewhere. EX: Getting data from rapidapi
 
 POST: Sends data directly to the server instead of the URL
 * Library, Dependencies, Import
