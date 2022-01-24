@@ -61,7 +61,7 @@ REST: Representational State Transfer is a system/style that provides standards 
 
 ![](https://cttcnet.typepad.com/.a/6a00d83453984169e20240a505d53e200b-pi)
 
-FETCH: FETCH is the asynchronous accessing as well as manipulation across a network. 
+FETCH: FETCH is the asynchronous accessing as well as manipulation across a network. Getting info for program.
 
 ![](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Fetching_data/moderne-web-site-architechture@2x.png)
 
@@ -75,21 +75,21 @@ Response: A response is when a computer responds to a request for data.
 
 ![](https://miro.medium.com/max/573/1*bx2bWzqeKCBndthiLGMK5g.png)
 
-* Blueprints : A blueprint is a plan/roadmap for what you want your software to look like. 
+* Blueprints : A blueprint is used as an organization for flask applications (simple).
 
 ![](https://uploads.gravitatedesign.com/legacy/blueprint_for_coding.jpg)
 
-* MVC: A model/view/control is a design pattern that is used to represent the relationship in between user interfaces and databases. Model is for data logic, the view is for transferring the data from the model tot he user, the controller is used to change the view when the data changes. 
+* MVC: A model/view/control is a design pattern that is used to represent the relationship between user interfaces and databases. Model is for data logic, the view is for transferring the data from the model to the user, the controller is used to change the view when the data changes. 
 
 ![](https://www.tutorialspoint.com/mvc_framework/images/model_view_controller.jpg)
 
 * Code Sequence, Procedures/Functions, Procedural Abstraction
 
-Code Sequence: A code sequence is a basic algorithm, where instructions/steps and executed in order. 
+Code Sequence: A code sequence is a basic algorithm, where instructions/steps and executed in order (multiple). 
 
 ![](https://www.researchgate.net/profile/Tivadar-Szemethy/publication/220369137/figure/fig2/AS:305629781610504@1449879226865/Example-E-Code-sequence.png)
 
-Procedures/Functions: A procedure is a module of code that executes a task that is referenced in a larger body of source code. 
+Procedures/Functions: A procedure is a module of code that executes a task that is referenced in a larger body of source code. Functions are used to output given different inputs. 
 
 ![](https://examradar.com/wp-content/uploads/2016/10/Fig.-1.1-Structure-of-procedural-oriented-programs.png)
 
@@ -103,11 +103,11 @@ OOP: Object Oriented Programming are models that focus on objects.
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--yR9z_YIG--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/q926dojhwqyfbbban1qp.png)
 
-Class: A class is a blueprint for object, which provides initial values.
+Class: A class creates object in OOP, objects don't have to have variables that apply to the whole program. 
 
 ![](https://raw.githubusercontent.com/ArjitS1/Raw/master/Student.jpg) 
 
-Attribute: An attribute is data stored within a class. Attributes are used to represent qualities/states of the class. 
+Attribute: An attribute is data stored within a class. Attributes are used to represent qualities/states of the class. Attributes can be changed to change the function. 
 
 ![](https://public.support.unisys.com/aseries/docs/ClearPath-MCP-19.0/86000502-416/86000502-416/images/009130_web.jpg)
 
@@ -115,7 +115,7 @@ Method: A method is a procedure that is part of a class, which is in an object w
 
 ![](https://mathbits.com/JavaBitsNotebook/Methods/methoddiagram.jpg)
 
-Object: An object is a abstract data type. It can have different attributes. 
+Object: An object is an abstract data type that represents a referenced code. It can have different attributes. 
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--yR9z_YIG--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/q926dojhwqyfbbban1qp.png)
 
@@ -127,10 +127,10 @@ Object: An object is a abstract data type. It can have different attributes.
 
 ![](https://www.freecodecamp.org/news/content/images/2020/04/sort-method.png)
 
-* Search-Linear: A linear search is the finding of a element within a list. 
+* Search-Linear: A linear search is the finding of a element within a list in order. 
 
 ![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/Linear-Search.png)
 
-* Search Binary: An algorithm to find item (list). 
+* Search Binary: An algorithm to find item by cutting list in half (list). 
 
 ![](https://www.geeksforgeeks.org/wp-content/uploads/Binary-Search.png)
