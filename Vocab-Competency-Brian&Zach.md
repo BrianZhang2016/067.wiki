@@ -57,7 +57,7 @@ Web API: An Application Programming Interface is a interface that provides commu
 
 ![](https://user-images.githubusercontent.com/37047405/150419295-b6045482-06b7-4283-b7be-2a62772b8480.png)
 
-REST: Representational State Transfer is a system/style that provides standards in order for computer systems to communicate (constraints). 
+REST: Representational State Transfer is a system/style that provides standards in order for computer systems to communicate (constraints). It is used to GET, PUT, POST and DELETE data types.
 
 ![](https://cttcnet.typepad.com/.a/6a00d83453984169e20240a505d53e200b-pi)
 
