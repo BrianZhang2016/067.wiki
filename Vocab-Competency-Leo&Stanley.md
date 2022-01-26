@@ -65,9 +65,11 @@
 **OOP, Class, Attribute, Method, Object**
 1. OOP: object-oriented programming - revolves around objects instead of functions
 2. Class: used to make one or more objects in OOP, an object can have specific variables that don't apply to the whole program.
-3. Attribute: when code can be set to different values - results in a changed look of function
+3. Attribute: when code can be set to different values - results in a changed look of the function
 4. Method: can be called by an objects
 5. Object: data that represents something and is referenced - contains certain values
+
+![](https://user-images.githubusercontent.com/89223570/151258582-a5b81cdb-5ccc-4a53-a751-c17c89fb686b.png)
 
 **CRUD**
 1. CRUD: create, read, update, delete - functions of a database
