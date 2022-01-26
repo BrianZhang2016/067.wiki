@@ -48,6 +48,16 @@ Parallel Computing: One single computer working on many different tasks
 Distributed computing: Many different computers working together on a task
 * Protocol, TCP/IP, HTTP, GET, POST
 
+```
+@app_starter.route('/covid19', methods=['GET', 'POST'])
+def covid19():
+    url = "https://corona-virus-world-and-india-data.p.rapidapi.com/api"
+    headers = {
+        'x-rapidapi-key': "dec069b877msh0d9d0827664078cp1a18fajsn2afac35ae063",
+        'x-rapidapi-host': "corona-virus-world-and-india-data.p.rapidapi.com"
+    }
+```
+
 Protocol: A list of steps and constraints to follow when something happens
 
 TCP (Transmission Control Protocol): The process where data is sent to an IP. Transfer data across the internet.
