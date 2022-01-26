@@ -24,7 +24,9 @@
 ![](https://lh3.googleusercontent.com/5wlaAfmF9P-5t6-tLsBBoH1pVRvebbnr1BEwaerT-c5qQifTCpRkfwnJ47joWGv-jVqhACRjgJKeWPtQWAr0HIR2brIKGUfLUepC6x-NcuzxpJ7pIP7SAeToph6_rTFIvnSAp-kTRg=w2400)
 
 **Computer Network, Parallel/Distributed computing**
-1. Computer Network: 
+1. Parallel Computing: multiple processors are used in a single computer in parallel
+2. Distributed Computing: uses multiple computing devices to process tasks 
+             ex. internet, email, electronic banking
 
 **Protocol, TCP/IP, HTTP, GET, POST**
 1. Protocol: rules determining how data can be transmitted through devices. Allows devices to communcate regardless of design/processes/design.
