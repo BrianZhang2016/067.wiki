@@ -62,6 +62,8 @@
 2. Procedures/Functions: procedures are instructions for the computer to execute the program. Functions are similar but they return outputs from different inputs.
 3. Procedural Abstraction: simplifying what is shown rather than what is really going on behind the scenes - using a program without understanding the entirety of the code
 
+![](https://user-images.githubusercontent.com/89223570/151260086-e6958645-4c99-4b23-907c-419a27b71fd9.png)
+
 **OOP, Class, Attribute, Method, Object**
 1. OOP: object-oriented programming - revolves around objects instead of functions
 2. Class: used to make one or more objects in OOP, an object can have specific variables that don't apply to the whole program.
