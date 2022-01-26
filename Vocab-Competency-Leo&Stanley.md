@@ -72,6 +72,8 @@
 **CRUD**
 1. CRUD: create, read, update, delete - functions of a database
 
+![](https://user-images.githubusercontent.com/89223570/151257845-01a6cc00-75d9-4b1e-9d3a-a7d9f6ca72f8.png)
+
 **Sort, Search-Linear/Binary**
 1. Sort: an operation that puts data in order
 2. Search-Linear/Binary: a linear search goes down the list 1 by 1 until finding the specified item or reaching the end of the list. A binary search keeps cutting the data in half until reaching the specified item. Binary searches only work with sorted data.
