@@ -142,6 +142,8 @@ OOP: Object Oriented Programming are models that focus on objects.
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--yR9z_YIG--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/q926dojhwqyfbbban1qp.png)
 
+![](https://user-images.githubusercontent.com/89223570/151258582-a5b81cdb-5ccc-4a53-a751-c17c89fb686b.png)
+
 Class: A class creates object in OOP, objects don't have to have variables that apply to the whole program. 
 
 ![](https://raw.githubusercontent.com/ArjitS1/Raw/master/Student.jpg) 
