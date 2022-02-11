@@ -1,5 +1,5 @@
 ## Requirements:
-* Input and a Output
+* Input and an Output
 * At least one list
 * At least one procedure
 * At least one algorithm
@@ -9,4 +9,10 @@
 
 Input: User selects a color
 
-Output: If selected color is correct player get a point
+Output: If the selected color is correct player gets a point
+
+List: The four different colors (Red, Yellow, Blue, Green)
+
+Procedure: If the user gets the color right, the user gains 1 point. If the user gets color wrong, the end game
+
+Algorithm: Repeats the previous colors before adding a new random one.
