@@ -6,14 +6,15 @@
 
 ## Idea:
 ### Simon Says in our "Our Games" tab
+Using Javascript
 
-Input: User selects a color
+Input: User repeats selected colors after computer randomly generates color
 
-Output: If the selected color is correct player gets a point
+Output: If the selected color is correct player gets a point and a new color is generated
 
-List: The four different colors (Red, Yellow, Blue, Green)
+List: The four different colors chosen at random will be stored inside a list (Red, Yellow, Blue, Green)
 
-Procedure: If the user gets the color right, the user gains 1 point. If the user gets color wrong, the end game
+Procedure: If the user gets the color right, the user gains 1 point. If the user gets color wrong, the game ends. There is also a procedure to generate and add a random color to the line of color to be repeated.
 
 Algorithm)
 
