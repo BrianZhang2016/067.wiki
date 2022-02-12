@@ -1,0 +1,39 @@
+## Requirements:
+* Input and an Output
+* At least one list
+* At least one procedure
+* At least one algorithm
+
+## Idea:
+### health reporter
+Using Javascript
+
+Input: user reports hours of sleep, hours of exercise, calorie intake, etc
+
+Output: tells if the user is healthy. if unhealthy, tell the user how they can improve
+
+List: values that the user inputs will be stored in a list
+
+Procedure: if sleep < 8, and or if hours of exercise < 1, and or if calorie intake 2000, display unhealthy and give user suggestions about how to improve
+
+Sequencing: First code asks for user input, then based on the information it receives it gives a specific output
+
+Selection: If user inputs meet requirements, then they are labeled as 'healthy'
+
+Iteration: repeats through questions until all questions are answered
+
+## Video
+We will submit a video that is:
+
+* Less than 1 minute 
+* With no collaboration
+* No voice, only text captions
+* Less than 30 MB in file size
+* .mp4, .wmv, .avi, or .mov format
+
+Video here:
+
+## Written Response
+Response to prompts 3a-3d
+
+Responses here:
