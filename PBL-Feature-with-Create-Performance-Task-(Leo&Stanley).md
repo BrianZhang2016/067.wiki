@@ -8,6 +8,9 @@
 ### health reporter
 Using Javascript
 
+#### Overview on Idea:
+Calculates daily activities (can include the amount of time you watched movies) and notifies if you should take a break from the internet and go outside.
+
 Input: user reports hours of sleep, hours of exercise, calorie intake, etc
 
 Output: tells if the user is healthy. if unhealthy, tell the user how they can improve
