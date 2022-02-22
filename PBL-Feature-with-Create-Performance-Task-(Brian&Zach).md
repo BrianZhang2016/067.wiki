@@ -34,6 +34,7 @@ We will submit a video that is:
 * .mp4, .wmv, .avi, or .mov format
 
 Video here:
+
 [Brian Zhang](https://www.wevideo.com/view/2576070205)
 
 ## Written Response
