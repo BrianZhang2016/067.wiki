@@ -37,7 +37,7 @@ The name of the list is panels
 ### iv. Describes what the data contained in the list represent in your program
 The data in the list describes the four different colors that are chosen at random
 
-### v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently, if you did not use the list 
+### v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently if you did not use the list 
 Without a list, it would be impossible for the game to work. This is because, without a list, the game wouldn't be able to repeat the previous sequence of colors for the user to select.
 
 ## 3c)
@@ -115,4 +115,72 @@ The procedure panelClicked first starts off with a panel being clicked which tri
 
 ## 3d)
 ### i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
+First call: 
+````
+     const getRandomPanel = () => {
+        const panels = [
+            topLeft,
+            topRight,
+            bottomLeft,
+            bottomRight
+        ];
+        return panels[parseInt(Math.random() * panels.length)];
+    };
 
+    const sequence = [getRandomPanel()];
+    let sequenceToGuess = [...sequence];
+...
+    //new round
+    sequence.push(getRandomPanel());
+                sequenceToGuess = [...sequence];
+                startFlashing();
+            }
+````
+
+Second call:
+````
+<div>
+    <div onclick="panelClicked(event.currentTarget)" class="panel top-left-panel"></div>
+    <div onclick="panelClicked(event.currentTarget)" class="panel top-right-panel"></div>
+</div>
+<div>
+    <div onclick="panelClicked(event.currentTarget)" class="panel bottom-left-panel"></div>
+    <div onclick="panelClicked(event.currentTarget)" class="panel bottom-right-panel"></div>
+</div>
+
+...
+
+ const panelClicked = panelClicked => {
+        if (!canClick) return;
+        const expectedPanel = sequenceToGuess.shift();
+        if (expectedPanel === panelClicked) {
+            if (sequenceToGuess.length === 0) {
+                //new round
+                sequence.push(getRandomPanel());
+                sequenceToGuess = [...sequence];
+                startFlashing();
+            }
+        } else {
+            //end game
+            alert("Game Over");
+        }
+    };
+````
+
+### ii. Describes what condition(s) is being tested by each call to the procedure
+Condition(s) tested by the first call:
+
+The first call tests the condition, if the sequence guessed, is correct compared to the given sequence
+
+Condition(s) tested by the second call
+
+The second call tests the condition, if the colors selected by the user are correct compared to the sequence given.
+
+### iii. Identifies the result of each call
+Result of the first call:
+
+The first call adds a random panel by using math.random to the previous sequence. Then the random panel is moved to the sequence that the user needs to guess.
+
+Result of the second call:
+
+The second call links the 4 different panels designed in Html and CSS to an algorithm. The algorithm would then check if the panels selected by the user are similar compared to the given sequence. If it isn't right, then it would end the game. If it is right, it would add another color to the sequence.
