@@ -35,7 +35,7 @@ const panels = [
 The name of the list is panels
 
 ### iv. Describes what the data contained in the list represent in your program
-The data in the list describes the four different colors that are chosen at random
+The data in the list describes the position of the four different colors that are chosen at random
 
 ### v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently if you did not use the list 
 Without a list, it would be impossible for the game to work. This is because, without a list, the game wouldn't be able to repeat the previous sequence of colors for the user to select.
@@ -100,7 +100,6 @@ Iteration:
     <div onclick="panelClicked(event.currentTarget)" class="panel bottom-left-panel"></div>
     <div onclick="panelClicked(event.currentTarget)" class="panel bottom-right-panel"></div>
 </div>
-...
   const panelClicked = panelClicked => {
         if (!canClick) return;
         const expectedPanel = sequenceToGuess.shift();
