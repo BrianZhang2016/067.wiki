@@ -5,6 +5,8 @@
 
 [Create Task Plan](https://github.com/BrianZhang2016/067/wiki/Create-Task-Plan)
 
+[Create Task Written Responses Brian Zhang](https://github.com/BrianZhang2016/067/wiki/Create-Task-Written-Responses-Brian-Zhang)
+
 [Deployment Plan](https://github.com/BrianZhang2016/067/wiki/Deployment-Plan)
 
 [Github Admins Policy Document](https://github.com/BrianZhang2016/067/wiki/Github-Admins-Policy-Document)
