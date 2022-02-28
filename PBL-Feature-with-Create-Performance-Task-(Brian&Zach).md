@@ -37,9 +37,13 @@ Video here:
 
 [Brian Zhang](https://youtu.be/xbqabzno7XA)
 
+[Zach Ye](https://youtu.be/RqLJFk9cLUQ)
+
 ## Written Response
 Response to prompts 3a-3d
 
 Responses here:
 
 [Brian Zhang](https://github.com/BrianZhang2016/067/wiki/Create-Task-Written-Responses-Brian-Zhang)
+
+[Zach Ye](https://github.com/BrianZhang2016/067/wiki/Create-Task-Written-Responses-Zachary-Ye)
