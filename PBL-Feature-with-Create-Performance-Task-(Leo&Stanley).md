@@ -36,6 +36,7 @@ We will submit a video that is:
 * .mp4, .wmv, .avi, or .mov format
 
 Video here:
+[Leo Sun](https://www.loom.com/share/3fc72f1ebe1d4ce68719f13eddac9b34)
 
 ## Written Response
 Response to prompts 3a-3d
