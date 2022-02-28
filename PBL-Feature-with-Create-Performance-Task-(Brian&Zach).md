@@ -35,7 +35,7 @@ We will submit a video that is:
 
 Video here:
 
-[Brian Zhang](https://www.wevideo.com/view/2576070205)
+[Brian Zhang](https://youtu.be/xbqabzno7XA)
 
 ## Written Response
 Response to prompts 3a-3d
