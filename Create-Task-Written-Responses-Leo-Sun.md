@@ -1,44 +1,38 @@
-# 3a)
+## 3a)
 ### i. Describes the overall purpose of the program
-The purpose of this program was to add a fun little game onto our "Our Games" tab for our website
+The overall purpose of the program was to create an application that can help people stay healthy.
 
 ### ii. Describes what functionality of the program is demonstrated in the video
-The computer would randomly generate a color. Then the user would have to repeat that color. When the computer selects a color, the main color disappears. When the user selects a color, the main color turns white. 
+The program decides if a user's habits are healthy or not based on the hours of sleep, minutes of exercise, amount of calories, and hours of screentime a user gets.
 
 ### iii. Describes the input and output of the program demonstrated in the video
-Input: User selects a color. Output: If the user perfectly selects the color given by the computer, a new color is added to the sequence. If the user doesn't perfectly repeat the given colors, an alert is given saying, "Game Over".
+Input:
+user inputs hours of sleep, minutes of exercise, amount of calories, and hours of screentime.
+Output:
+if hours of sleep < 8, tell the user to sleep more
+if minutes of exercise < 30, tell the user to exercise more
+if calories < 2000, tell the user to eat more
+if screentime > 12, tell the user to stop looking at a screen
 
 ## 3b)
 ### i. The first program code segment must show how data have been stored in the list. 
 ````
-const panels = [
-            topLeft,
-            topRight,
-            bottomLeft,
-            bottomRight
-        ];
+yeah
 ````
 
 ### ii. The second program code segment must show the data in the same list being used, such as creating new data from the existing data or accessing multiple elements in the list, as part of fulfilling the program’s purpose. 
 ````
- const panels = [
-            topLeft,
-            topRight,
-            bottomLeft,
-            bottomRight
-        ];
-        return panels[parseInt(Math.random() * panels.length)];
-    };
+yeah
 ````
 
 ### iii. Identifies the name of the list being used in this response
-The name of the list is panels
+yeah
 
 ### iv. Describes what the data contained in the list represent in your program
-The data in the list describes the position of the four different colors that are chosen at random
+yeah
 
 ### v. Explains how the selected list manages complexity in your program code by explaining why your program code could not be written, or how it would be written differently if you did not use the list 
-Without a list, it would be impossible for the game to work. This is because, without a list, the game wouldn't be able to repeat the previous sequence of colors for the user to select.
+yeah
 
 ## 3c)
 ### i. The first program code segment must be a student-developed procedure that: 
@@ -48,34 +42,14 @@ Without a list, it would be impossible for the game to work. This is because, wi
 
 Sequencing:
 ````
-  const sequence = [getRandomPanel()];
-    let sequenceToGuess = [...sequence];
-
+yeah
 ...
-
-    const panelClicked = panelClicked => {
-        if (!canClick) return;
-        const expectedPanel = sequenceToGuess.shift();
-        if (expectedPanel === panelClicked) {
+yeah
 ````
 
 Selection:
 ````
-  const panelClicked = panelClicked => {
-        if (!canClick) return;
-        const expectedPanel = sequenceToGuess.shift();
-        if (expectedPanel === panelClicked) {
-            if (sequenceToGuess.length === 0) {
-                //new round
-                sequence.push(getRandomPanel());
-                sequenceToGuess = [...sequence];
-                startFlashing();
-            }
-        } else {
-            //end game
-            alert("Game Over");
-        }
-    };
+yeah
 ````
 
 Iteration:
