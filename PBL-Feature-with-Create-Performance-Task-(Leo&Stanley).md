@@ -37,9 +37,11 @@ We will submit a video that is:
 
 Video here:
 [Leo Sun](https://www.loom.com/share/3fc72f1ebe1d4ce68719f13eddac9b34)
+[Stanley Yan](https://www.loom.com/share/998a0d34132d46f781f7f01f154127ec)
 
 ## Written Response
 Response to prompts 3a-3d
 
 Responses here:
 [Leo Sun](https://github.com/BrianZhang2016/067/wiki/Create-Task-Written-Responses-Leo-Sun)
+[Stanley Yan](https://github.com/BrianZhang2016/067/wiki/Create-Task-Written-Response-Stanley-Yan)
