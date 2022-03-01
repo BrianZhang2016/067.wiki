@@ -126,7 +126,7 @@ healthy(list)
 It takes in variables that the user inputs and compares it to given values to determine whether or not the user should change their habits
 
 ### iv. Explains in detailed steps how the algorithm implemented in the identified procedure works. Your explanation must be detailed enough for someone else to recreate it.
-The algorithm has set values that were researched on google. These values were the baseline of whether someone was declared healthy or unhealthy. Then some pre-typed messages are displayed based on the input value and its relation with the parameters.
+Algorithm has base values determing if a habit was healthy or not. Different message displayed depending of whether a habit is healthy or not. 
 
 ## 3d)
 ### i. Describes two calls to the procedure identified in written response 3c. Each call must pass a different argument(s) that causes a different segment of code in the algorithm to execute.
