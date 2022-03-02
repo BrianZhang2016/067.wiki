@@ -1,3 +1,6 @@
+# What can I do with Tech to improve mine or others education?
+Tech allows for easier communication and access to more materials compared to education just based on books and paper. For example, there are certain websites such as collegeboard that helps students prepare for their ap exams. These websites can include textbooks, videos, and review questions, as well as mock tests. The communication aspect of technology allows students to easily communicate with teachers. If someone is stuck on a homework problem, they don't have to wait until the next day to get help. They can simply email their teachers for assistance. They can even try searching the problem up on google themselves due to their access to technology and the internet.
+
 # People Viewing our Website
 
 ![Image from iOS (3)](https://user-images.githubusercontent.com/89234480/156456979-dcb75d40-a0d0-416b-85f4-4fe487a2b337.jpg) 
