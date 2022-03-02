@@ -1,4 +1,4 @@
-## People Viewing our Website
+# People Viewing our Website
 
 ![Image from iOS (3)](https://user-images.githubusercontent.com/89234480/156456979-dcb75d40-a0d0-416b-85f4-4fe487a2b337.jpg) 
 
@@ -10,7 +10,7 @@
 
 ![Image from iOS (4)](https://user-images.githubusercontent.com/89234480/156457060-9b685a88-c132-4e08-adf1-a04bf0aaa7b0.jpg)
 
-## Other People's Exhibits
+# Other People's Exhibits
 
 ![Image from iOS (5)](https://user-images.githubusercontent.com/89234480/156457666-2857b83f-0afb-459f-a769-4000690694a5.jpg)
 
