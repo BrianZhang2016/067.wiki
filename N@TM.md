@@ -8,6 +8,9 @@ I can use tech to improve other's education or my own. This is because with tech
 ## Zachary Ye
 Technology is an endless tool that can be used to improve many people's educations. With the limitless and inexpensive potential of the internet, it has the ability to reach many people and educated many students. Education can be improved through technology with the use of pages like canvas and synergy, where students can submit assignments and view grades anytime they want, not just at school. Technology also allows students to reach fields they otherwise could not have, such as computer science. Overall, technology improves our education because it allows for students to access school services whenever they want and allows a tool for education that is easy to access and is inexpensive. 
 
+## Stanley Yan
+Tech can be used to improve education because of how easy it is for multiple to connect and share their ideas. For example, people learning before the internet had to manually search through libraries to find any piece of information, but now, everything and anything can be found with a simple google search. If they have an issue they can't solve, an infographic or youtube video can easily explain it. People can even look up free courses for topics like animation, computer science, etc to broaden their skillset. All in all, tech allows people to easily and quickily learn new things and finding information. 
+
 # People Viewing our Website
 
 ![Image from iOS (3)](https://user-images.githubusercontent.com/89234480/156456979-dcb75d40-a0d0-416b-85f4-4fe487a2b337.jpg) 
